@@ -1,0 +1,14 @@
+# LocaFact Open Tools Hub
+> Ten zero-upload browser-local compliance, e-invoicing, banking, and CI/CD developer tools with MIT open-source engines.
+
+- EU E-Invoice Precheck (G-02): https://eu-einvoice-precheck.applecore-mcp.workers.dev/ | MIT Repo: https://github.com/applecore2002-sketch/eu-einvoice-precheck — XRechnung 3.0, ZUGFeRD 2.3 & Factur-X PDF/A-3 local validator + DATEV EXTF / FEC export.
+- EU BFSG & DSGVO Compliance Guard (G-03): https://eu-bfsg-dsgvo-guard.applecore-mcp.workers.dev/ | MIT Repo: https://github.com/applecore2002-sketch/eu-bfsg-dsgvo-check — WCAG 2.2 AA / BFSG precheck + DSGVO Google Fonts & third-party leak scanner + GitHub Action.
+- UK HMRC CIS Batch PDS & CIS300 (G-04): https://uk-cis-pds-batch.applecore-mcp.workers.dev/ | MIT Repo: https://github.com/applecore2002-sketch/uk-cis-pds-validator — 10-digit UTR Mod-11 validation, monthly HMRC CIS-340 subcontractor statements & CIS300 summary.
+- EU 27-Country Quarterly VAT OSS (2026) (G-06): https://eu-vat-oss-reconciler.applecore-mcp.workers.dev/ | MIT Repo: https://github.com/applecore2002-sketch/eu-vat-oss-reconciler — Verified 2026 EU VAT rates (EE 24%, FI 25.5%, SK 23%, RO 21%), integer-cent math & B2B reverse charge.
+- Canada CPA-005 1464-Byte EFT Generator (G-07): https://canada-cpa005-eft.applecore-mcp.workers.dev/ | MIT Repo: https://github.com/applecore2002-sketch/canada-cpa005-eft-validator — Payments Canada Standard 005 fixed-width 1,464-byte A/C/D/Z builder + Julian 0YYDDD dates.
+- Australia ATO TPAR.C01 & ABN Mod-89 (G-08): https://au-ato-tpar-generator.applecore-mcp.workers.dev/ | MIT Repo: https://github.com/applecore2002-sketch/au-ato-tpar-validator — Official 11-digit ABN Modulus-89 validator, GST 1/11th audit & 628-byte electronic TPAR.C01.
+- Swiss SIX ISO-20022 QR-Bill Batch (G-09): https://swiss-qrbill-batch.applecore-mcp.workers.dev/ | MIT Repo: https://github.com/applecore2002-sketch/swiss-qrbill-validator — CH/LI IBAN Mod-97, QR-IBAN IID 30000-31999 enforcement, 27-digit QRR Mod-10 recursive & SPC 0200.
+- SecVault Security Questionnaire Matcher (G-10): https://sec-questionnaire-vault.applecore-mcp.workers.dev/ | MIT Repo: https://github.com/applecore2002-sketch/sec-questionnaire-vault — Deterministic Okapi BM25 local Policy Vault matcher with explicit zero-hallucination GAP flagging.
+- AgentSEO Guard (MCP & GitHub Action) (G-05): https://agentseo-guard.applecore-mcp.workers.dev/ | MIT Repo: https://github.com/applecore2002-sketch/agentseo-guard-mcp — Reversible static HTML SEO & GEO diff auditing via Remote MCP (Glama TDQS A 4.2) & GitHub Action.
+- LocaFact Render & n8n Handoff Tools (G-01): https://locafact.com/workflows | MIT Repo: https://github.com/applecore2002-sketch/locafact-render-mcp — Deterministic HTML/SVG-to-PNG rendering API & MCP + free browser n8n workflow handoff checker.
+- Homebrew Tap: https://github.com/applecore2002-sketch/homebrew-tools
