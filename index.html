@@ -1,62 +1,367 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>LocaFact Open Tools — 10 Zero-Upload Compliance, Banking &amp; Developer Utilities</title>
-  <meta name="description" content="10 privacy-first browser-local compliance, e-invoicing, banking, and CI/CD developer tools (XRechnung, BFSG/DSGVO, HMRC CIS, EU VAT OSS, Canada CPA-005, AU TPAR, Swiss QR-Bill, Security Questionnaire Vault). MIT open-source core.">
-  <link rel="canonical" href="https://applecore2002-sketch.github.io/">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "LocaFact Privacy-First Compliance & Developer Tools", "url": "https://applecore2002-sketch.github.io/", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "SoftwareApplication", "name": "EU E-Invoice Precheck", "applicationCategory": "BusinessApplication", "operatingSystem": "Web, macOS, Windows, Linux", "url": "https://eu-einvoice-precheck.applecore-mcp.workers.dev/", "codeRepository": "https://github.com/applecore2002-sketch/eu-einvoice-precheck", "description": "XRechnung 3.0, ZUGFeRD 2.3 & Factur-X PDF/A-3 local validator + DATEV EXTF / FEC export.", "license": "https://opensource.org/licenses/MIT"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "SoftwareApplication", "name": "EU BFSG & DSGVO Compliance Guard", "applicationCategory": "BusinessApplication", "operatingSystem": "Web, macOS, Windows, Linux", "url": "https://eu-bfsg-dsgvo-guard.applecore-mcp.workers.dev/", "codeRepository": "https://github.com/applecore2002-sketch/eu-bfsg-dsgvo-check", "description": "WCAG 2.2 AA / BFSG precheck + DSGVO Google Fonts & third-party leak scanner + GitHub Action.", "license": "https://opensource.org/licenses/MIT"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "SoftwareApplication", "name": "UK HMRC CIS Batch PDS & CIS300", "applicationCategory": "BusinessApplication", "operatingSystem": "Web, macOS, Windows, Linux", "url": "https://uk-cis-pds-batch.applecore-mcp.workers.dev/", "codeRepository": "https://github.com/applecore2002-sketch/uk-cis-pds-validator", "description": "10-digit UTR Mod-11 validation, monthly HMRC CIS-340 subcontractor statements & CIS300 summary.", "license": "https://opensource.org/licenses/MIT"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "SoftwareApplication", "name": "EU 27-Country Quarterly VAT OSS (2026)", "applicationCategory": "BusinessApplication", "operatingSystem": "Web, macOS, Windows, Linux", "url": "https://eu-vat-oss-reconciler.applecore-mcp.workers.dev/", "codeRepository": "https://github.com/applecore2002-sketch/eu-vat-oss-reconciler", "description": "Verified 2026 EU VAT rates (EE 24%, FI 25.5%, SK 23%, RO 21%), integer-cent math & B2B reverse charge.", "license": "https://opensource.org/licenses/MIT"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "SoftwareApplication", "name": "Canada CPA-005 1464-Byte EFT Generator", "applicationCategory": "BusinessApplication", "operatingSystem": "Web, macOS, Windows, Linux", "url": "https://canada-cpa005-eft.applecore-mcp.workers.dev/", "codeRepository": "https://github.com/applecore2002-sketch/canada-cpa005-eft-validator", "description": "Payments Canada Standard 005 fixed-width 1,464-byte A/C/D/Z builder + Julian 0YYDDD dates.", "license": "https://opensource.org/licenses/MIT"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "SoftwareApplication", "name": "Australia ATO TPAR.C01 & ABN Mod-89", "applicationCategory": "BusinessApplication", "operatingSystem": "Web, macOS, Windows, Linux", "url": "https://au-ato-tpar-generator.applecore-mcp.workers.dev/", "codeRepository": "https://github.com/applecore2002-sketch/au-ato-tpar-validator", "description": "Official 11-digit ABN Modulus-89 validator, GST 1/11th audit & 628-byte electronic TPAR.C01.", "license": "https://opensource.org/licenses/MIT"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "SoftwareApplication", "name": "Swiss SIX ISO-20022 QR-Bill Batch", "applicationCategory": "BusinessApplication", "operatingSystem": "Web, macOS, Windows, Linux", "url": "https://swiss-qrbill-batch.applecore-mcp.workers.dev/", "codeRepository": "https://github.com/applecore2002-sketch/swiss-qrbill-validator", "description": "CH/LI IBAN Mod-97, QR-IBAN IID 30000-31999 enforcement, 27-digit QRR Mod-10 recursive & SPC 0200.", "license": "https://opensource.org/licenses/MIT"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "SoftwareApplication", "name": "SecVault Security Questionnaire Matcher", "applicationCategory": "BusinessApplication", "operatingSystem": "Web, macOS, Windows, Linux", "url": "https://sec-questionnaire-vault.applecore-mcp.workers.dev/", "codeRepository": "https://github.com/applecore2002-sketch/sec-questionnaire-vault", "description": "Deterministic Okapi BM25 local Policy Vault matcher with explicit zero-hallucination GAP flagging.", "license": "https://opensource.org/licenses/MIT"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "SoftwareApplication", "name": "AgentSEO Guard (MCP & GitHub Action)", "applicationCategory": "BusinessApplication", "operatingSystem": "Web, macOS, Windows, Linux", "url": "https://agentseo-guard.applecore-mcp.workers.dev/", "codeRepository": "https://github.com/applecore2002-sketch/agentseo-guard-mcp", "description": "Reversible static HTML SEO & GEO diff auditing via Remote MCP (Glama TDQS A 4.2) & GitHub Action.", "license": "https://opensource.org/licenses/MIT"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "SoftwareApplication", "name": "LocaFact Render & n8n Handoff Tools", "applicationCategory": "BusinessApplication", "operatingSystem": "Web, macOS, Windows, Linux", "url": "https://locafact.com/workflows", "codeRepository": "https://github.com/applecore2002-sketch/locafact-render-mcp", "description": "Deterministic HTML/SVG-to-PNG rendering API & MCP + free browser n8n workflow handoff checker.", "license": "https://opensource.org/licenses/MIT"}}]}</script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LocaFact — 11 Privacy-First Compliance, Tax &amp; Developer Tools (*.locafact.com)</title>
+  <meta name="description" content="Zero-upload browser-local &amp; MIT CLI validators for EU DAC7/UK MRDPO DPI-XML, XRechnung/ZUGFeRD, German BFSG/DSGVO, UK HMRC CIS, EU VAT OSS, Canada CPA-005, Australia ATO TPAR, Swiss QR-Bill, Security Questionnaires, and Remote MCP / Gemini CLI Extensions." />
+  <link rel="canonical" href="https://applecore2002-sketch.github.io/" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "LocaFact 11-Tool Privacy-First Compliance & Developer Hub",
+  "url": "https://applecore2002-sketch.github.io/",
+  "numberOfItems": 11,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "EU DAC7 & UK HMRC MRDPO DPI-XML v1.0",
+        "url": "https://dac7.locafact.com/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web, macOS, Linux, Windows",
+        "description": "EU-27 + UK DPI_OECD v1.0 XML, UK UTR Mod-11, IBAN Mod-97, €2,000/30-tx safe harbor, A4 Seller Statements",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "EUR"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "EU E-Invoice Precheck (XRechnung / ZUGFeRD / Factur-X)",
+        "url": "https://einvoice.locafact.com/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web, macOS, Linux, Windows",
+        "description": "EN 16931 & BR-DE-15 validator, DATEV EXTF & French FEC batch exporter",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "EUR"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "EU BFSG & DSGVO Compliance Guard",
+        "url": "https://bfsg.locafact.com/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web, macOS, Linux, Windows",
+        "description": "WCAG 2.2 AA unrounded contrast precision & DSGVO external CDN/Google Fonts leak scanner",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "EUR"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "UK HMRC CIS Monthly PDS & CIS300 Reconciler",
+        "url": "https://cis.locafact.com/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web, macOS, Linux, Windows",
+        "description": "UK UTR Mod-11, 0%/20%/30% CIS deduction engine, printable A4 PDS batch & CIS300 summary",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "EUR"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "EU 27-Country Quarterly VAT OSS Reconciler (2026 Rates)",
+        "url": "https://vatoss.locafact.com/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web, macOS, Linux, Windows",
+        "description": "EU-27 2026 VAT rates (incl. FI 25.5%), €10,000 threshold, B2B reverse charge split",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "EUR"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "Canada CPA-005 1464-Byte EFT Generator",
+        "url": "https://cpa005.locafact.com/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web, macOS, Linux, Windows",
+        "description": "Payments Canada Standard 005 1464-byte A/C/D/Z fixed-width EFT builder & 0YYDDD Julian dates",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "Australia ATO TPAR.C01 & ABN Mod-89 Validator",
+        "url": "https://tpar.locafact.com/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web, macOS, Linux, Windows",
+        "description": "628-byte ATO TPAR.C01 generator & 11-digit ABN Modulus-89 checksum validator",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "Swiss SIX ISO-20022 QR-Bill Batch Validator",
+        "url": "https://qrbill.locafact.com/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web, macOS, Linux, Windows",
+        "description": "SIX SPC 0200 QR-IBAN vs IBAN, QRR Mod-10 recursive checksum, ISO-11649 SCOR Mod-97",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "EUR"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "B2B SaaS Security Questionnaire Local Vault",
+        "url": "https://secvault.locafact.com/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web, macOS, Linux, Windows",
+        "description": "Zero-hallucination SIG Lite / CAIQ CSV matcher from local Markdown/JSON policy vault",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "AgentSEO Guard MCP (Static HTML SEO Diff Auditor)",
+        "url": "https://agentseo.locafact.com/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web, macOS, Linux, Windows",
+        "description": "Remote Streamable HTTP MCP & Gemini CLI Extension generating reversible Git diffs",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "Workflow SEO & GEO Skills + Free SKILL.md Builder",
+        "url": "https://skills.locafact.com/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web, macOS, Linux, Windows",
+        "description": "Deterministic SKILL.md generator, robots.txt AI crawler checker & llms.txt validator",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    }
+  ]
+}
+  </script>
   <style>
-    :root{--bg:#f8fafc;--ink:#0f172a;--muted:#475569;--card:#fff;--border:#cbd5e1;--accent:#0f766e}
-    *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
-    header{background:#0f172a;color:#f8fafc;padding:36px 20px}
-    .wrap{max-width:1080px;margin:0 auto}
-    h1{margin:0 0 8px;font-size:clamp(1.6rem,3vw,2.2rem)}
-    .lead{margin:0 0 14px;color:#cbd5e1;max-width:780px}
-    .pills{display:flex;flex-wrap:wrap;gap:8px;font-size:12px}
-    .pills span{background:#1e293b;border:1px solid #334155;padding:4px 10px;border-radius:999px}
-    main{padding:28px 20px 56px}
-    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px}
-    .card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:18px;display:flex;flex-direction:column;gap:10px}
-    .meta{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);font-weight:600}
-    .card h2{margin:0;font-size:1.1rem}.card h2 a{color:var(--ink);text-decoration:none}
-    .card p{margin:0;font-size:.92rem;color:#334155;flex:1}
-    .links{display:flex;gap:8px;flex-wrap:wrap;margin-top:4px}
-    .btn{padding:7px 12px;border-radius:6px;font-size:13px;font-weight:600;text-decoration:none;border:1px solid var(--border);color:var(--ink)}
-    .btn.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
-    .box{background:#fff;border:1px solid var(--border);border-radius:10px;padding:18px;margin-top:24px}
-    pre{background:#0f172a;color:#e2e8f0;padding:12px;border-radius:8px;overflow-x:auto;font-size:13px}
-    footer{border-top:1px solid var(--border);padding:20px;font-size:13px;color:var(--muted);text-align:center}
+    :root { --bg:#0b1020; --card:#121933; --border:#25315c; --text:#eef2ff; --muted:#9fb0d8; --accent:#5eead4; --accent2:#818cf8; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    .wrap { max-width:1120px; margin:0 auto; padding:40px 20px 64px; }
+    header { margin-bottom:32px; border-bottom:1px solid var(--border); padding-bottom:24px; }
+    h1 { font-size:2rem; margin:0 0 10px; letter-spacing:-.02em; }
+    .sub { color:var(--muted); max-width:820px; margin:0 0 16px; }
+    .pillbar { display:flex; flex-wrap:wrap; gap:10px; }
+    .pill { display:inline-block; padding:6px 12px; border:1px solid var(--border); border-radius:999px; color:var(--accent); text-decoration:none; font-size:.9rem; background:#101730; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(310px,1fr)); gap:18px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px; display:flex; flex-direction:column; gap:10px; }
+    .meta { display:flex; justify-content:space-between; align-items:center; font-size:.82rem; }
+    .badge { background:#1f2b54; color:var(--accent); padding:2px 8px; border-radius:6px; font-weight:700; }
+    .price { color:var(--muted); }
+    h2 { font-size:1.12rem; margin:0; }
+    h2 a { color:var(--text); text-decoration:none; }
+    h2 a:hover { color:var(--accent); }
+    .card p { margin:0; color:var(--muted); font-size:.94rem; flex:1; }
+    .links { display:flex; gap:10px; flex-wrap:wrap; margin-top:6px; }
+    .btn { background:var(--accent); color:#082f2c; padding:8px 12px; border-radius:8px; text-decoration:none; font-weight:700; font-size:.88rem; }
+    .ghost { border:1px solid var(--border); color:var(--text); padding:8px 12px; border-radius:8px; text-decoration:none; font-size:.88rem; }
+    pre { background:#070b17; border:1px solid var(--border); padding:14px; border-radius:10px; overflow:auto; font-size:.88rem; color:#c7d2fe; }
+    section { margin-top:36px; }
+    footer { margin-top:48px; padding-top:20px; border-top:1px solid var(--border); color:var(--muted); font-size:.9rem; }
+    footer a { color:var(--accent); }
   </style>
 </head>
 <body>
-  <header><div class="wrap">
-    <h1>LocaFact Privacy-First Compliance &amp; Developer Hub</h1>
-    <p class="lead">Ten 100% browser-local utilities backed by zero-dependency MIT engines. Built for European, UK, Canadian, Australian, Swiss, and SaaS teams who refuse to upload sensitive financial or NDA spreadsheets to third-party SaaS clouds.</p>
-    <div class="pills"><span>CSP connect-src 'none'</span><span>MIT Open-Source Core</span><span>Homebrew Tap (macOS/Linux)</span><span>Zero-Dependency GitHub Actions</span></div>
-  </div></header>
-  <main class="wrap">
-    <section class="grid"><article class="card" data-cat="EU & Tax"><div class="meta"><span>G-02 · EU & Tax</span><span>Free local / €29-€69 Pro</span></div><h2><a href="https://eu-einvoice-precheck.applecore-mcp.workers.dev/">EU E-Invoice Precheck</a></h2><p>XRechnung 3.0, ZUGFeRD 2.3 & Factur-X PDF/A-3 local validator + DATEV EXTF / FEC export.</p><div class="links"><a class="btn primary" href="https://eu-einvoice-precheck.applecore-mcp.workers.dev/">Open Local Tool</a><a class="btn" href="https://github.com/applecore2002-sketch/eu-einvoice-precheck">MIT GitHub Repo</a></div></article>
-<article class="card" data-cat="Privacy & CI"><div class="meta"><span>G-03 · Privacy & CI</span><span>Free local / €29-€79 Pro</span></div><h2><a href="https://eu-bfsg-dsgvo-guard.applecore-mcp.workers.dev/">EU BFSG & DSGVO Compliance Guard</a></h2><p>WCAG 2.2 AA / BFSG precheck + DSGVO Google Fonts & third-party leak scanner + GitHub Action.</p><div class="links"><a class="btn primary" href="https://eu-bfsg-dsgvo-guard.applecore-mcp.workers.dev/">Open Local Tool</a><a class="btn" href="https://github.com/applecore2002-sketch/eu-bfsg-dsgvo-check">MIT GitHub Repo</a></div></article>
-<article class="card" data-cat="UK Payroll"><div class="meta"><span>G-04 · UK Payroll</span><span>Free local / €34-€89 Pro</span></div><h2><a href="https://uk-cis-pds-batch.applecore-mcp.workers.dev/">UK HMRC CIS Batch PDS & CIS300</a></h2><p>10-digit UTR Mod-11 validation, monthly HMRC CIS-340 subcontractor statements & CIS300 summary.</p><div class="links"><a class="btn primary" href="https://uk-cis-pds-batch.applecore-mcp.workers.dev/">Open Local Tool</a><a class="btn" href="https://github.com/applecore2002-sketch/uk-cis-pds-validator">MIT GitHub Repo</a></div></article>
-<article class="card" data-cat="EU & Tax"><div class="meta"><span>G-06 · EU & Tax</span><span>Free local / €39-€89 Pro</span></div><h2><a href="https://eu-vat-oss-reconciler.applecore-mcp.workers.dev/">EU 27-Country Quarterly VAT OSS (2026)</a></h2><p>Verified 2026 EU VAT rates (EE 24%, FI 25.5%, SK 23%, RO 21%), integer-cent math & B2B reverse charge.</p><div class="links"><a class="btn primary" href="https://eu-vat-oss-reconciler.applecore-mcp.workers.dev/">Open Local Tool</a><a class="btn" href="https://github.com/applecore2002-sketch/eu-vat-oss-reconciler">MIT GitHub Repo</a></div></article>
-<article class="card" data-cat="Banking"><div class="meta"><span>G-07 · Banking</span><span>Free local / $39-$89 Pro</span></div><h2><a href="https://canada-cpa005-eft.applecore-mcp.workers.dev/">Canada CPA-005 1464-Byte EFT Generator</a></h2><p>Payments Canada Standard 005 fixed-width 1,464-byte A/C/D/Z builder + Julian 0YYDDD dates.</p><div class="links"><a class="btn primary" href="https://canada-cpa005-eft.applecore-mcp.workers.dev/">Open Local Tool</a><a class="btn" href="https://github.com/applecore2002-sketch/canada-cpa005-eft-validator">MIT GitHub Repo</a></div></article>
-<article class="card" data-cat="Tax & Payroll"><div class="meta"><span>G-08 · Tax & Payroll</span><span>Free local / $39-$89 Pro</span></div><h2><a href="https://au-ato-tpar-generator.applecore-mcp.workers.dev/">Australia ATO TPAR.C01 & ABN Mod-89</a></h2><p>Official 11-digit ABN Modulus-89 validator, GST 1/11th audit & 628-byte electronic TPAR.C01.</p><div class="links"><a class="btn primary" href="https://au-ato-tpar-generator.applecore-mcp.workers.dev/">Open Local Tool</a><a class="btn" href="https://github.com/applecore2002-sketch/au-ato-tpar-validator">MIT GitHub Repo</a></div></article>
-<article class="card" data-cat="Banking"><div class="meta"><span>G-09 · Banking</span><span>Free local / €39-€89 Pro</span></div><h2><a href="https://swiss-qrbill-batch.applecore-mcp.workers.dev/">Swiss SIX ISO-20022 QR-Bill Batch</a></h2><p>CH/LI IBAN Mod-97, QR-IBAN IID 30000-31999 enforcement, 27-digit QRR Mod-10 recursive & SPC 0200.</p><div class="links"><a class="btn primary" href="https://swiss-qrbill-batch.applecore-mcp.workers.dev/">Open Local Tool</a><a class="btn" href="https://github.com/applecore2002-sketch/swiss-qrbill-validator">MIT GitHub Repo</a></div></article>
-<article class="card" data-cat="Security & CI"><div class="meta"><span>G-10 · Security & CI</span><span>Free local / $39-$99 Pro</span></div><h2><a href="https://sec-questionnaire-vault.applecore-mcp.workers.dev/">SecVault Security Questionnaire Matcher</a></h2><p>Deterministic Okapi BM25 local Policy Vault matcher with explicit zero-hallucination GAP flagging.</p><div class="links"><a class="btn primary" href="https://sec-questionnaire-vault.applecore-mcp.workers.dev/">Open Local Tool</a><a class="btn" href="https://github.com/applecore2002-sketch/sec-questionnaire-vault">MIT GitHub Repo</a></div></article>
-<article class="card" data-cat="Dev & CI"><div class="meta"><span>G-05 · Dev & CI</span><span>Free MCP / $29-$79 Pro</span></div><h2><a href="https://agentseo-guard.applecore-mcp.workers.dev/">AgentSEO Guard (MCP & GitHub Action)</a></h2><p>Reversible static HTML SEO & GEO diff auditing via Remote MCP (Glama TDQS A 4.2) & GitHub Action.</p><div class="links"><a class="btn primary" href="https://agentseo-guard.applecore-mcp.workers.dev/">Open Local Tool</a><a class="btn" href="https://github.com/applecore2002-sketch/agentseo-guard-mcp">MIT GitHub Repo</a></div></article>
-<article class="card" data-cat="Dev & API"><div class="meta"><span>G-01 · Dev & API</span><span>Free trial / $39 One-Time</span></div><h2><a href="https://locafact.com/workflows">LocaFact Render & n8n Handoff Tools</a></h2><p>Deterministic HTML/SVG-to-PNG rendering API & MCP + free browser n8n workflow handoff checker.</p><div class="links"><a class="btn primary" href="https://locafact.com/workflows">Open Local Tool</a><a class="btn" href="https://github.com/applecore2002-sketch/locafact-render-mcp">MIT GitHub Repo</a></div></article></section>
-    <section class="box">
-      <h2>Install Free Open-Source Validators via Homebrew (macOS / Linux)</h2>
-      <pre>brew tap applecore2002-sketch/tools
-brew install applecore2002-sketch/tools/eu-bfsg-dsgvo-check
-brew install applecore2002-sketch/tools/sec-questionnaire-vault</pre>
-      <p>Browse all formulae: <a href="https://github.com/applecore2002-sketch/homebrew-tools">github.com/applecore2002-sketch/homebrew-tools</a></p>
+  <div class="wrap">
+    <header>
+      <h1>LocaFact — 11 Privacy-First Compliance &amp; Developer Tools</h1>
+      <p class="sub">100% browser-local &amp; zero-dependency MIT CLI validators for statutory EU, UK, Swiss, Canadian, Australian, and B2B SaaS workflows — all hosted on official <code>*.locafact.com</code> domains with zero file uploads.</p>
+      <div class="pillbar">
+        <a class="pill" href="https://locafact.com/tools">Official Catalog (locafact.com/tools)</a>
+        <a class="pill" href="https://github.com/applecore2002-sketch/homebrew-tools">Homebrew Tap (4 Formulae)</a>
+        <a class="pill" href="https://locafact.com/mcp">LocaFact Render MCP</a>
+        <a class="pill" href="/llms.txt">llms.txt</a>
+      </div>
+    </header>
+
+    <main class="grid">
+      <article class="card">
+        <div class="meta"><span class="badge">G-11</span><span class="price">Free Local + Pro €69 / €149</span></div>
+        <h2><a href="https://dac7.locafact.com/">EU DAC7 & UK HMRC MRDPO DPI-XML v1.0</a></h2>
+        <p>EU-27 + UK DPI_OECD v1.0 XML, UK UTR Mod-11, IBAN Mod-97, €2,000/30-tx safe harbor, A4 Seller Statements</p>
+        <div class="links">
+          <a class="btn" href="https://dac7.locafact.com/">Open dac7.locafact.com &rarr;</a>
+          <a class="ghost" href="https://github.com/applecore2002-sketch/eu-uk-dac7-dpi-validator">MIT CLI Source</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="meta"><span class="badge">G-02</span><span class="price">Free Local + Pro €29 / €69</span></div>
+        <h2><a href="https://einvoice.locafact.com/">EU E-Invoice Precheck (XRechnung / ZUGFeRD / Factur-X)</a></h2>
+        <p>EN 16931 & BR-DE-15 validator, DATEV EXTF & French FEC batch exporter</p>
+        <div class="links">
+          <a class="btn" href="https://einvoice.locafact.com/">Open einvoice.locafact.com &rarr;</a>
+          <a class="ghost" href="https://github.com/applecore2002-sketch/eu-einvoice-precheck">MIT CLI Source</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="meta"><span class="badge">G-03</span><span class="price">Free Local + Pro €29 / €79</span></div>
+        <h2><a href="https://bfsg.locafact.com/">EU BFSG & DSGVO Compliance Guard</a></h2>
+        <p>WCAG 2.2 AA unrounded contrast precision & DSGVO external CDN/Google Fonts leak scanner</p>
+        <div class="links">
+          <a class="btn" href="https://bfsg.locafact.com/">Open bfsg.locafact.com &rarr;</a>
+          <a class="ghost" href="https://github.com/applecore2002-sketch/eu-bfsg-dsgvo-check">MIT CLI Source</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="meta"><span class="badge">G-04</span><span class="price">Free Local + Pro €34 / €89</span></div>
+        <h2><a href="https://cis.locafact.com/">UK HMRC CIS Monthly PDS & CIS300 Reconciler</a></h2>
+        <p>UK UTR Mod-11, 0%/20%/30% CIS deduction engine, printable A4 PDS batch & CIS300 summary</p>
+        <div class="links">
+          <a class="btn" href="https://cis.locafact.com/">Open cis.locafact.com &rarr;</a>
+          <a class="ghost" href="https://github.com/applecore2002-sketch/uk-cis-pds-validator">MIT CLI Source</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="meta"><span class="badge">G-06</span><span class="price">Free Local + Pro €39 / €89</span></div>
+        <h2><a href="https://vatoss.locafact.com/">EU 27-Country Quarterly VAT OSS Reconciler (2026 Rates)</a></h2>
+        <p>EU-27 2026 VAT rates (incl. FI 25.5%), €10,000 threshold, B2B reverse charge split</p>
+        <div class="links">
+          <a class="btn" href="https://vatoss.locafact.com/">Open vatoss.locafact.com &rarr;</a>
+          <a class="ghost" href="https://github.com/applecore2002-sketch/eu-vat-oss-reconciler">MIT CLI Source</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="meta"><span class="badge">G-07</span><span class="price">Free Local + Pro $39 / $89</span></div>
+        <h2><a href="https://cpa005.locafact.com/">Canada CPA-005 1464-Byte EFT Generator</a></h2>
+        <p>Payments Canada Standard 005 1464-byte A/C/D/Z fixed-width EFT builder & 0YYDDD Julian dates</p>
+        <div class="links">
+          <a class="btn" href="https://cpa005.locafact.com/">Open cpa005.locafact.com &rarr;</a>
+          <a class="ghost" href="https://github.com/applecore2002-sketch/canada-cpa005-eft-validator">MIT CLI Source</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="meta"><span class="badge">G-08</span><span class="price">Free Local + Pro $39 / $89</span></div>
+        <h2><a href="https://tpar.locafact.com/">Australia ATO TPAR.C01 & ABN Mod-89 Validator</a></h2>
+        <p>628-byte ATO TPAR.C01 generator & 11-digit ABN Modulus-89 checksum validator</p>
+        <div class="links">
+          <a class="btn" href="https://tpar.locafact.com/">Open tpar.locafact.com &rarr;</a>
+          <a class="ghost" href="https://github.com/applecore2002-sketch/au-ato-tpar-validator">MIT CLI Source</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="meta"><span class="badge">G-09</span><span class="price">Free Local + Pro €39 / €89</span></div>
+        <h2><a href="https://qrbill.locafact.com/">Swiss SIX ISO-20022 QR-Bill Batch Validator</a></h2>
+        <p>SIX SPC 0200 QR-IBAN vs IBAN, QRR Mod-10 recursive checksum, ISO-11649 SCOR Mod-97</p>
+        <div class="links">
+          <a class="btn" href="https://qrbill.locafact.com/">Open qrbill.locafact.com &rarr;</a>
+          <a class="ghost" href="https://github.com/applecore2002-sketch/swiss-qrbill-validator">MIT CLI Source</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="meta"><span class="badge">G-10</span><span class="price">Free Local + Pro $39 / $99</span></div>
+        <h2><a href="https://secvault.locafact.com/">B2B SaaS Security Questionnaire Local Vault</a></h2>
+        <p>Zero-hallucination SIG Lite / CAIQ CSV matcher from local Markdown/JSON policy vault</p>
+        <div class="links">
+          <a class="btn" href="https://secvault.locafact.com/">Open secvault.locafact.com &rarr;</a>
+          <a class="ghost" href="https://github.com/applecore2002-sketch/sec-questionnaire-vault">MIT CLI Source</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="meta"><span class="badge">G-05</span><span class="price">Free Local + Pro $29 / $79</span></div>
+        <h2><a href="https://agentseo.locafact.com/">AgentSEO Guard MCP (Static HTML SEO Diff Auditor)</a></h2>
+        <p>Remote Streamable HTTP MCP & Gemini CLI Extension generating reversible Git diffs</p>
+        <div class="links">
+          <a class="btn" href="https://agentseo.locafact.com/">Open agentseo.locafact.com &rarr;</a>
+          <a class="ghost" href="https://github.com/applecore2002-sketch/agentseo-guard-mcp">MIT CLI Source</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="meta"><span class="badge">Tools</span><span class="price">Free Local + Pro $19 / $29</span></div>
+        <h2><a href="https://skills.locafact.com/">Workflow SEO & GEO Skills + Free SKILL.md Builder</a></h2>
+        <p>Deterministic SKILL.md generator, robots.txt AI crawler checker & llms.txt validator</p>
+        <div class="links">
+          <a class="btn" href="https://skills.locafact.com/">Open skills.locafact.com &rarr;</a>
+          <a class="ghost" href="https://github.com/applecore2002-sketch/workflow-seo-skills-free">MIT CLI Source</a>
+        </div>
+      </article>
+    </main>
+
+    <section>
+      <h2>Install CLI Validators via Homebrew &amp; Gemini CLI Extensions</h2>
+      <pre><code># Homebrew Tap (macOS / Linux — 4 verified SHA-256 formulae)
+brew tap applecore2002-sketch/tools https://github.com/applecore2002-sketch/homebrew-tools
+brew install eu-uk-dac7-dpi-validator eu-bfsg-dsgvo-check sec-questionnaire-vault au-ato-tpar-validator
+
+# Gemini CLI Extensions (Remote Streamable HTTP MCP)
+gemini extensions install https://github.com/applecore2002-sketch/locafact-render-mcp
+gemini extensions install https://github.com/applecore2002-sketch/agentseo-guard-mcp</code></pre>
     </section>
-  </main>
-  <footer>
-    <p>LocaFact Open Tools · <a href="https://github.com/applecore2002-sketch">GitHub Profile</a> · <a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">sitemap.xml</a> · Support: <code>support@locafact.com</code></p>
-  </footer>
+
+    <footer>
+      Operated by <a href="https://locafact.com/tools">LocaFact</a> &middot; <a href="https://github.com/applecore2002-sketch">GitHub Organization</a> &middot; <a href="/llms.txt">llms.txt</a> &middot; <a href="/sitemap.xml">sitemap.xml</a>
+    </footer>
+  </div>
 </body>
 </html>
