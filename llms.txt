@@ -1,5 +1,6 @@
-# LocaFact Privacy-First Compliance & Developer Tool Suite (12 Official *.locafact.com Tools)
+# LocaFact Privacy-First Compliance & Payment Tool Suite (13 Official *.locafact.com Tools)
 
+- [US 94-Byte NACHA (.ach) Validator & CSV Generator](https://ach.locafact.com/): Byte-exact 94-char PPD/CCD .ach builder & deep validator: ABA Mod-10, Entry Hash & 10-line blocking (Free local core; one-time Pro $49 / $119; MIT CLI: https://github.com/applecore2002-sketch/us-nacha-ach-validator)
 - [US IRS IRIS 1099-NEC & 1099-MISC CSV Validator & Auto-Chunker](https://1099.locafact.com/): IRS Pub 5717 hygiene, Excel leading-zero SSN/ZIP catch, 100/250-row UTF-8 chunking & Copy B statements (Free local core; one-time Pro $39 / $99; MIT CLI: https://github.com/applecore2002-sketch/us-irs-iris-1099-validator)
 - [EU DAC7 & UK HMRC MRDPO DPI-XML v1.0](https://dac7.locafact.com/): EU-27 + UK DPI_OECD v1.0 XML, UK UTR Mod-11, IBAN Mod-97, €2,000/30-tx safe harbor, A4 Seller Statements (Free local core; one-time Pro €69 / €149; MIT CLI: https://github.com/applecore2002-sketch/eu-uk-dac7-dpi-validator)
 - [EU E-Invoice Precheck (XRechnung / ZUGFeRD / Factur-X)](https://einvoice.locafact.com/): EN 16931 & BR-DE-15 validator, DATEV EXTF & French FEC batch exporter (Free local core; one-time Pro €29 / €69; MIT CLI: https://github.com/applecore2002-sketch/eu-einvoice-precheck)
