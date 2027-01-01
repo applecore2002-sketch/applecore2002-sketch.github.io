@@ -1,5 +1,6 @@
-# LocaFact Privacy-First Compliance & Payment Tool Suite (14 Official *.locafact.com Tools)
+# LocaFact Privacy-First Compliance, Sustainability & Payment Tool Suite (15 Official *.locafact.com Tools)
 
+- [EU EUDR GeoJSON & TRACES NT Polygon Pre-Validator & Auto-Repair](https://eudr.locafact.com/): EU Regulation 2023/1115 WGS84 geodesic >4 ha check, RFC 7946 winding, Z-strip, bowtie & Lat/Lon repair (Free Local & MIT; MIT CLI: https://github.com/applecore2002-sketch/eu-eudr-geojson-validator)
 - [EU SEPA ISO 20022 pain.001.001.09 XML Builder & Validator](https://sepa.locafact.com/): Mandatory Nov 2026+ structured PstlAdr builder & deep pain.001 XML inspector across 36 SEPA countries (Free Local & MIT; MIT CLI: https://github.com/applecore2002-sketch/eu-sepa-pain001-v09-validator)
 - [US 94-Byte NACHA (.ach) Validator & CSV Generator](https://ach.locafact.com/): Byte-exact 94-char PPD/CCD .ach builder & deep validator: ABA Mod-10, Entry Hash & 10-line blocking ($49 / $119; MIT CLI: https://github.com/applecore2002-sketch/us-nacha-ach-validator)
 - [US IRS IRIS 1099-NEC & 1099-MISC CSV Validator & Auto-Chunker](https://1099.locafact.com/): IRS Pub 5717 hygiene, Excel leading-zero SSN/ZIP catch, 100/250-row UTF-8 chunking & Copy B statements ($39 / $99; MIT CLI: https://github.com/applecore2002-sketch/us-irs-iris-1099-validator)
