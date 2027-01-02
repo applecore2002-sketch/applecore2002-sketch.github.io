@@ -1,5 +1,6 @@
-# LocaFact Privacy-First Security, Compliance, Payroll, Sustainability & Payment Tool Suite (23 Official *.locafact.com Tools)
+# LocaFact Privacy-First Security, Compliance, Payroll, Sustainability & Payment Tool Suite (24 Official *.locafact.com Tools)
 
+- [Belgium & EU Peppol BIS 3.0 UBL 2.1 XML Pre-Validator & Builder](https://peppol.locafact.com/): Mandatory Belgian B2B Peppol BIS 3.0 & EN 16931 UBL 2.1 pre-validator: 0208 KBO/BCE Mod-97, 20+ EAS schemes, R003 BuyerRef & BR-CO-10/15 math (€49 / €119; MIT CLI: https://github.com/applecore2002-sketch/eu-peppol-bis3-ubl-validator)
 - [Static OWASP MCP & SKILL.md Security + SHA-256 Pinning Auditor](https://mcpscan.locafact.com/): Offline OWASP MCP01–MCP06 prompt injection, curl|bash, unpinned npx & SHA-256 rug-pull lockfile scanner + SARIF 2.1.0 CI CLI ($39 / $99; MIT CLI: https://github.com/applecore2002-sketch/mcp-skill-security-scanner)
 - [Poland KSeF FA(3) XML Pre-Validator & CSV-to-FA(3) Builder](https://ksef.locafact.com/): Mandatory Jan 1, 2027 Polish KSeF FA(3) namespace, 10-digit NIP Mod-11, API 2.4.0+ zero-BOM guard & P_13/P_14/P_15 VAT reconciliation (€49 / €119; MIT CLI: https://github.com/applecore2002-sketch/pl-ksef-fa3-xml-validator)
 - [Australia ATO SuperStream SAFF CSV Validator & 12% SG Auditor](https://superstream.locafact.com/): Q2 FY26-27 Super Guarantee due 28 Jan 2027: 11-digit ABN Mod-89, TFN Mod-11, APRA USI, SMSF ESA/BSB & 12.0% SG shortfall audit ($49 / $119; MIT CLI: https://github.com/applecore2002-sketch/au-ato-superstream-saff-validator)
