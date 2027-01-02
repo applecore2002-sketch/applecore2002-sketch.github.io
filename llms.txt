@@ -1,5 +1,6 @@
-# LocaFact Privacy-First Compliance, Payroll, Sustainability & Payment Tool Suite (20 Official *.locafact.com Tools)
+# LocaFact Privacy-First Compliance, Payroll, Sustainability & Payment Tool Suite (21 Official *.locafact.com Tools)
 
+- [Australia ATO SuperStream SAFF CSV Validator & 12% SG Auditor](https://superstream.locafact.com/): Q2 FY26-27 Super Guarantee due 28 Jan 2027: 11-digit ABN Mod-89, TFN Mod-11, APRA USI, SMSF ESA/BSB & 12.0% SG shortfall audit ($49 / $119; MIT CLI: https://github.com/applecore2002-sketch/au-ato-superstream-saff-validator)
 - [US State Payroll SUTA ICESA 275-Byte Wage File Validator & Generator](https://icesa.locafact.com/): NASWA/ICESA 275-byte A/B/E/S/T/F builder & validator across 30+ states (due 31 Jan 2027): Excel leading-zero SSN guard & implied-cent S/T/F reconciliation ($49 / $119; MIT CLI: https://github.com/applecore2002-sketch/us-suta-icesa-275-validator)
 - [EU EC Sales List (ESL / German BZSt ZM) & EU-27 VAT Checksum Validator](https://esl.locafact.com/): EU B2B reverse-charge returns (due 25 Jan 2027): EU-27 VAT math checksums, domestic/non-EU exclusion & whole-EUR BZSt ELSTER ZM CSV / ESL XML (€49 / €119; MIT CLI: https://github.com/applecore2002-sketch/eu-ec-sales-list-zm-validator)
 - [Canada CRA T4 XML (T619 + T4Slip + T4Summary) Validator & Generator](https://t4.locafact.com/): CRA mandatory >=6 slips XML (due 28 Feb 2027): SIN Luhn Mod-10, 2026 CPP/CPP2/EI caps & T4Summary reconciliation ($49 / $119; MIT CLI: https://github.com/applecore2002-sketch/canada-cra-t4-xml-validator)
